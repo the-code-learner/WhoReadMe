@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./assets/repository-banner.svg" alt="WhoReadMe — repository banner" width="100%" />
+</p>
+
 # Who Read Me
 
 Who Read Me is a self-hostable email tracking and tracker-detection product for Gmail. It combines a Chrome extension with Cloudflare infrastructure so an individual user can deploy their own private instance.
